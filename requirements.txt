@@ -1,0 +1,9 @@
+fastapi # Backend API framework
+uvicorn[standard] # ASGI server for FastAPI
+pybaseball         # Pull MLB stats
+pandas             # Data manipulation
+numpy             # Numerical operations
+scikit-learn       # ML models (LinearRegression, RandomForest, etc.)
+pydantic           # Data validation for FastAPI schemas
+python-dotenv      # Load environment variables (optional)
+pytest           # Testing framework
